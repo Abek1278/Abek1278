@@ -72,20 +72,6 @@ Aiming for a software engineering role.
 
 ---
 
-## 🔥 Contribution Activity
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=abek1278&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=abek1278&theme=github-dark&mode=dark" />
-  <img alt="Contribution activity" src="https://www.gitskins.com/api/section/heatmap?username=abek1278&theme=github-dark&mode=dark" />
-</picture>
-
-</div>
-
----
-
 ## 🎯 Current Focus
 
 ```diff
