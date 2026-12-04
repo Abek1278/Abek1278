@@ -11,9 +11,8 @@
   <img src="https://www.gitskins.com/api/section/stats?username=abek1278&theme=github-dark&mode=dark" alt="Abhishek Tiwari's GitHub Trophies" />
 </p>
 <p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=abek1278&theme=github-dark&mode=dark" alt="abek1278's Activity Graph" />
+  <img src="https://www.gitskins.com/api/section/projects?username=abek1278&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F215399471%3Fu%3D11176e0c6de857175191d3cbaef0cbcd0a5d1604%26v%3D4" alt="abek1278 projects visual" />
 </p>
-
 ## 🛠️ Languages & Tools
 
 > ## Programming Languages
