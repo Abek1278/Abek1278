@@ -1,5 +1,3 @@
-## Hey! I am Abhishek Tiwari
-
 <p align="center">
   <img src="https://www.gitskins.com/api/section/hero?username=abek1278&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F215399471%3Fu%3D11176e0c6de857175191d3cbaef0cbcd0a5d1604%26v%3D4" alt="abek1278 hero visual" />
 </p>
