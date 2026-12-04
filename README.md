@@ -1,6 +1,8 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Abhishek Tiwari</h1>
+## Hey! I am Abhishek Tiwari
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=abek1278&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F215399471%3Fu%3D11176e0c6de857175191d3cbaef0cbcd0a5d1604%26v%3D4" alt="abek1278 hero visual" />
+</p>
 
 ## 📌 About Me
 - 💡 <em>✏️ A sentence about you and what you do.</em>
