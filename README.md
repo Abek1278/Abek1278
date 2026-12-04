@@ -97,8 +97,6 @@ Aiming for a software engineering role.
 
 ---
 
----
-
 ## 📡 Connect
 
 <div align="center">
