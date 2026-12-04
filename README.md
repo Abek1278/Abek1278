@@ -1,10 +1,6 @@
 <div align="center">
 
-<!-- Animated Living Identity Banner -->
-<!---->
-
 <br/>
-
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&random=false&width=750&height=60&lines=Hi!+I'm+abek1278+%F0%9F%91%8B" alt="Typing SVG" />
@@ -24,19 +20,19 @@
 
 <div align="center">
 
-<!---->
+Second-year B.Tech CSE (IoT & Cybersecurity) student at LTCE, Navi Mumbai.<br/>
+Building strong foundations in C/C++, DSA and core CS, and building websites for local businesses on the side.<br/>
+Aiming for a software engineering role.
 
 </div>
 
-
-
-## ⚔️ `> cat inventory.txt` — Skill Tree
+## 🧰 Tech Stack
 
 <div align="center">
 
 **🧠 Languages**
 
-<img src="https://skillicons.dev/icons?i=py,c,java,js,html,css,r&theme=dark" />
+<img src="https://skillicons.dev/icons?i=py,c,cpp,java,js,html,css&theme=dark" />
 
 **🌐 Frameworks & Libraries**
 
@@ -66,7 +62,7 @@
 
 ---
 
-## 📊 `> ./stats --player=abek1278`
+## 📊 GitHub Stats
 
 <div align="center">
 
@@ -79,7 +75,7 @@
 
 ---
 
-## 🏆 `> unlock --achievements`
+## 🏆 Achievements
 
 <div align="center">
 
@@ -89,57 +85,46 @@
 
 ---
 
-## 📈 `> tail -f /var/log/commits.log`
-
-<div align="center">
-
-<!---->
-
-</div>
-
----
-
-## 🐍 `> ./snake.exe --eat=contributions`
+## 🔥 Contribution Activity
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=abek1278&theme=github-dark&mode=dark" />
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=abek1278&theme=github-dark&mode=dark" />
-  <img alt="snake eating contributions" src="https://www.gitskins.com/api/section/heatmap?username=abek1278&theme=github-dark&mode=dark" />
+  <img alt="Contribution activity" src="https://www.gitskins.com/api/section/heatmap?username=abek1278&theme=github-dark&mode=dark" />
 </picture>
 
 </div>
 
 ---
 
-## 🎯 `> cat current_quests.log`
+## 🎯 Current Focus
 
 ```diff
-+ [ACTIVE]    🚀 Building: Data Science & ML Projects
-+ [ACTIVE]    📚 Learning: AI/ML, Deep Learning, React
++ [ACTIVE]    📚 Learning: C/C++ mastery, CS fundamentals (OS, COA, DBMS, Algorithms)
 + [ACTIVE]    💻 Grinding: DSA & Competitive Programming
-! [PENDING]   📊 Goal: Publish research in Data Science
-! [PENDING]   🌐 Shipping: Full-stack data-driven web apps
-- [LOCKED]    👑 Boss Fight: Land a dream role in Data Science / AI
++ [ACTIVE]    🌐 Building: Websites for local businesses (GetReadySites)
+! [PENDING]   🛠️ Next: Solid C/C++ and full-stack projects
+! [PENDING]   🎓 Goal: GATE CSE 2028
+- [LOCKED]    👑 Boss Fight: Land a software engineering role at a top product company
 ```
 
 <div align="center">
 
-| 🕹️ Stat | ▰▰▰▰▰▰▰▰▱▱ | Level |
+| 🕹️ Skill | Progress | Level |
 |:--|:--|:--|
-| 🐍 Python | `████████░░` | **80%** |
-| 📊 Data Science | `███████░░░` | **70%** |
-| 🧠 AI / ML | `██████░░░░` | **60%** |
-| ⚛️ React | `██████░░░░` | **60%** |
-| 🏗️ DSA | `███████░░░` | **70%** |
+| 🐍 Python | `███████░░░` | **70%** |
+| ⚙️ C / C++ | `██████░░░░` | **60%** |
+| 🏗️ DSA | `████░░░░░░` | **40%** |
+| 🌐 Web Dev | `██████░░░░` | **60%** |
 | ☕ Caffeine | `██████████` | **MAX** |
 
 </div>
 
 ---
 
-## 🎧 `> now_playing --mode=focus`
+## 🎧 Now Playing
 
 <div align="center">
 
@@ -149,7 +134,7 @@
 
 ---
 
-## 📡 `> ping --connect`
+## 📡 Connect
 
 <div align="center">
 
@@ -160,16 +145,6 @@
 
 <br/><br/>
 
-```bash
-$ echo "There is no spoon. Only data." | lolcat
-$ python3 -c "print('Hello, World! 🧠')"
-$ exit 0   # GAME OVER? Nah — INSERT COIN TO CONTINUE 🪙
-```
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=140&section=footer&text=INSERT%20COIN%20TO%20CONTINUE&fontSize=26&fontColor=00FF41&animation=twinkling&fontAlignY=68" width="100%"/>
 
 </div>
-
-<!-- badge-auto: badge-pr-1 pr1 -->
-
-<p align="center"><sub>Abhishek Tiwari · <a href="https://www.gitskins.com/readme-generator?template=community-night-shift-zckz">Night Shift</a> template by <a href="https://www.gitskins.com/creators/Avijit010325">@Avijit010325</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
