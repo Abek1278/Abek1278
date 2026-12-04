@@ -1,51 +1,30 @@
-<h1 align="center">Hi, I'm Abhishek 👋</h1>
-<h3 align="center">CSE (IoT & Cybersecurity) student building toward core software engineering</h3>
+<div align="center">
 
-<p align="center">
-  I'm moving deeper into software engineering & CS fundamentals — strengthening DSA, systems thinking,
-  and real project work, while preparing seriously for <b>GATE CSE</b>. I build at the intersection of
-  <b>AI, robotics, IoT, and cybersecurity</b>, and I'm looking to collaborate on real projects and learn
-  from experienced developers.
+![Intro](./assets/hero.svg?v=1)
+
+![About](./assets/about-life.svg?v=1)
+
+![Stack](./assets/stack.svg?v=1)
+
+![ID](./assets/id-dashboard.svg?v=1)
+
+![Connect](./assets/connect.svg?v=1)
+
+<p>
+  <a href="https://github.com/Abek1278"><img src="https://img.shields.io/badge/GitHub-Abek1278-2bd9ff?style=for-the-badge&logo=github&logoColor=0b0a17" alt="GitHub" /></a>
+  <a href="https://linkedin.com/in/abhishekt1278"><img src="https://img.shields.io/badge/LinkedIn-abhishekt1278-2bd9ff?style=for-the-badge&logo=linkedin&logoColor=0b0a17" alt="LinkedIn" /></a>
+  <a href="https://instagram.com/Abek_Shek"><img src="https://img.shields.io/badge/Instagram-%40Abek__Shek-ff4f8b?style=for-the-badge&logo=instagram&logoColor=0b0a17" alt="Instagram" /></a>
+  <a href="mailto:abhishekt1278@gmail.com"><img src="https://img.shields.io/badge/Email-abhishekt1278%40gmail.com-ff4f8b?style=for-the-badge&logo=gmail&logoColor=0b0a17" alt="Email" /></a>
 </p>
 
-<br>
+</div>
 
-## 🔭 Currently
-- 📚 Building strong CS fundamentals — DSA, systems, and core software engineering
-- 🎯 Preparing for GATE CSE
-- 🤖 Working on robotics/IoT projects, including a disaster-management search & rescue concept
-- 💼 Open to software / AIoT / edge-AI internship and collaboration opportunities
+---
 
-## 🛠️ Featured Work
-- **Line-Follower Robot** — Arduino UNO, IR sensors, L298N motor driver with PID-inspired control logic
-- **National Level Hackathon 360° 2.0** — Finalist
-- **IoT & Embedded Systems Internship** — Directronics, hands-on with embedded hardware and firmware
-- **45-day Robo-AI Training (My Equation)** — 190-hour robotics program
+## Featured Projects
 
-## ⚙️ Tech Stack
-
-**Languages**
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-
-**Hardware / IoT**
-![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-
-**Web / Backend**
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-
-**Tools**
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
-
-<br>
-
-## 🌐 Connect with Me
-
-<p align="center">
-  <a href="https://instagram.com/Abek_Shek"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/abhishekt1278"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:abhishekt1278@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" /></a>
-</p>
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
-</p>
+| Project | Description | Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **Line-Following-Robot** | Arduino-based autonomous line-following robot using an 8-channel IR sensor array, N20 geared motors, motor drivers, and PID control for accurate line tracking. | Arduino · PID · Embedded C | [View Repo](https://github.com/Abek1278/Line-Following-Robot) |
+| **CProgramming** | Structured collection of C programming fundamentals, problem-solving, data structures, and practical programs with examples and notes. | C · DSA | [View Repo](https://github.com/Abek1278/CProgramming) |
+| **student_managment_system** | JavaScript-based student management application for organizing and tracking student records. | JavaScript | [View Repo](https://github.com/Abek1278/student_managment_system) |
