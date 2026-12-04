@@ -3,10 +3,6 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=abek1278"><img src="https://www.gitskins.com/api/section/stats?username=abek1278&theme=github-dark&mode=dark" alt="abek1278's GitHub Stats" width="49%" /></a>
   <img src="https://streak-stats.demolab.com/?user=abek1278&theme=nightowl&hide_border=true&cache_seconds=86400" alt="abek1278's GitHub Streak" width="49%" />
 </p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=abek1278&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
 <p align="center">
   <img src="https://www.gitskins.com/api/section/projects?username=abek1278&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F215399471%3Fu%3D11176e0c6de857175191d3cbaef0cbcd0a5d1604%26v%3D4" alt="abek1278 projects visual" />
 </p>
