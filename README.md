@@ -1,14 +1,14 @@
 <div align="center">
 
-![Intro](./assets/hero.svg?v=1)
+![Intro](./assets/hero.svg?v=2)
 
-![About](./assets/about-life.svg?v=1)
+![About](./assets/about-life.svg?v=2)
 
-![Stack](./assets/stack.svg?v=1)
+![Stack](./assets/stack.svg?v=2)
 
-![ID](./assets/id-dashboard.svg?v=1)
+![ID](./assets/id-dashboard.svg?v=2)
 
-![Connect](./assets/connect.svg?v=1)
+![Connect](./assets/connect.svg?v=2)
 
 <p>
   <a href="https://github.com/Abek1278"><img src="https://img.shields.io/badge/GitHub-Abek1278-2bd9ff?style=for-the-badge&logo=github&logoColor=0b0a17" alt="GitHub" /></a>
